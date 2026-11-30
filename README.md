@@ -205,18 +205,5 @@ separately, and are written so they can later be code-generated.
 hexapod-kinematics-sim/
 ├── README.md
 ├── src/
-│   ├── hexapod_sim.m            # GUI and main loop
-│   ├── hexapod_params.m         # all constants in one place
-│   ├── hexapod_legs.m           # gait + body pose + IK/FK for all legs
-│   ├── hexapod_ik.m
-│   ├── hexapod_fk.m
-├── docs/
-│   ├── theory.md                # derivations, each linked to the function that implements it
-│   ├── conventions.md           # frames, leg order, signs, units
-│   ├── user_guide.md            # controls and workflows
-│   ├── design_decisions.md      # the deviations in section 5, with reasoning
-│   ├── validation.md
-│   └── images/
-└── assets/                      # screenshots, demo GIF
-```
-
+│   ├── hexapod_sim.m            # GUI and main loop,  gait + body pose + IK/FK for all legs, and all constants in one place
+└──  images/

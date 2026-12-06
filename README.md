@@ -196,11 +196,8 @@ separately, and are written so they can later be code-generated.
 6. Hardware validation and comparison against logged robot data.
 7. Extension to a 12-DOF quadruped.
 
-## 9. Repository layout
-
-```
-hexapod-kinematics-sim/
-├── README.md
-├── src/
-│   ├── hexapod_sim.m            # GUI and main loop,  gait + body pose + IK/FK for all legs, and all constants in one place
-└──  images/
+## 9. Visuals
+<img width="1366" height="768" alt="Screenshot (476)" src="https://github.com/user-attachments/assets/6aba1c12-a151-48d0-9543-6283b662abac" />
+<img width="1366" height="768" alt="Screenshot (477)" src="https://github.com/user-attachments/assets/6361f0b8-6726-4a2e-8b64-90d28b0a15dc" />
+<img width="1366" height="768" alt="Screenshot (474)" src="https://github.com/user-attachments/assets/88e966c8-865b-406f-b047-c2a61bff5788" />
+<img width="1366" height="768" alt="Screenshot (480)" src="https://github.com/user-attachments/assets/f30a4576-5c2b-44f5-9ce7-b8f898ec5dc9" />

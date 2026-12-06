@@ -28,9 +28,6 @@ Requirements: MATLAB (developed and run on R2024a). No toolboxes needed.
 >> hexapod_sim
 ```
 
-Close the figure window to stop the simulation. If MATLAB prints "Operation terminated by user" you
-stopped it with Ctrl+C; closing the window is the clean way to exit.
-
 ### Controls
 
 | Control | Function |
